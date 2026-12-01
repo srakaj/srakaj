@@ -1,6 +1,6 @@
-# srakaj.com portfolio
+# srakaj.com personal website
 
-A lightweight static portfolio for Saranda Rakaj, focused on Legal Engineering, Legal Operations, Privacy and AI.
+A lightweight static personal website for Saranda Rakaj, focused on intellectual and professional pursuits.
 
 ## Structure
 
