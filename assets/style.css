@@ -325,3 +325,13 @@ img { max-width: 100%; }
   .project-title { font-size: 1.5rem; }
   .case-meta { grid-template-columns: 1fr; }
 }
+
+/* SITE STUDIO OVERRIDES START */
+h1{
+  font-weight: 300 !important;
+}
+
+a.brand{
+  font-size: 15px !important;
+}
+/* SITE STUDIO OVERRIDES END */
