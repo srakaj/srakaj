@@ -335,3 +335,12 @@ a.brand{
   font-size: 15px !important;
 }
 /* SITE STUDIO OVERRIDES END */
+
+/* SITE STUDIO OVERRIDES START */
+h1{
+  font-size: 40px !important;
+  line-height: 89.px !important;
+  display: grid !important;
+  top: auto !important;
+}
+/* SITE STUDIO OVERRIDES END */
